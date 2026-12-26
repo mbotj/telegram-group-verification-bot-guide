@@ -1,10 +1,16 @@
-# Telegram 验群机器人 · 操作指南
+# Telegram 验群机器人 · 群资料核验、认证卡片与官方联系方式
 
 **简体中文** · [English](languages/en.md) · [العربية](languages/ar.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [हिन्दी](languages/hi.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Português](languages/pt.md) · [Русский](languages/ru.md) · [ไทย](languages/th.md) · [Türkçe](languages/tr.md) · [Tiếng Việt](languages/vi.md) · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md)
 
 在 Telegram 与独立 Web 工作台管理群权限、关键词、欢迎消息、共享预设及上下课，按所有者和授权管理员范围操作。
 
 [产品官网](https://krgbot.com/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+
+## 群成员看到的资料和后台不一致
+
+1. 先核对群 ID，群名相同也可能是两个不同的群。确认当前管理员获授权管理该群。
+2. 分别检查登记的群名、验群图片、官方联系方式。若还要修改共享预设，先核对它关联的其他群。
+3. 保存后让普通成员重新查看验群卡片并核对内容。若目标是让新人通过验证后再发言，请使用群管机器人。
 
 ## 如何检查群资料是否对应正确的群？
 
