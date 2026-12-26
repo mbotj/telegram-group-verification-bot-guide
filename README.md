@@ -26,6 +26,8 @@
 
 [登记验群资料](https://krgbot.com/bots/groupguard/guide#certificate) · [换群后的验证步骤](https://krgbot.com/bots/groupguard/guide#guard-verify)
 
+[复制验群机器人换群核验表](checklist.md)
+
 ## 功能介绍
 
 - 关键词回复：精确或模糊匹配、多条回复、触发身份和启停设置。
