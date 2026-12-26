@@ -20,6 +20,12 @@
 
 [查看首次配置和排查步骤](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/guides/telegram-group-verification-bot.md)
 
+## 验群机器人换群后要重新核对什么？
+
+把旧群与新群分成两行，记录群 ID、展示名称、认证图片和官方联系方式。即使名称没有变化，也要检查成员从新群拿到的卡片是否对应新群。
+
+[登记验群资料](https://krgbot.com/bots/groupguard/guide#certificate) · [换群后的验证步骤](https://krgbot.com/bots/groupguard/guide#guard-verify)
+
 ## 功能介绍
 
 - 关键词回复：精确或模糊匹配、多条回复、触发身份和启停设置。
