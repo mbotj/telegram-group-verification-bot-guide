@@ -6,6 +6,8 @@
 
 [产品官网](https://krgbot.com/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
+**如何识别同名群？** [在线查看核对群资料和认证卡片](https://krgbot.com/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_field_guide&utm_content=group-verification#certificate) · [下载速查手册，见第 7 页](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)
+
 ## 群成员看到的资料和后台不一致
 
 1. 先核对群 ID，群名相同也可能是两个不同的群。确认当前管理员获授权管理该群。
