@@ -4,7 +4,7 @@
 
 Telegram ve web'de grup izinleri, anahtar kelimeler, selamlamalar, paylaşılan önayarlamalar ve oturum açma ve kapatma yönetin. Erişim sahibi ve yönetici izinlerine bağlıdır.
 
-[Ürün sayfası](https://krgbot.com/intl/tr/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_tr) · [@KRGBOT](https://t.me/KRGBOT) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
+[Ürün sayfası](https://krgbot.com/intl/tr/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_tr) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
 
 ## Özellikler
 

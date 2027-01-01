@@ -4,7 +4,7 @@
 
 Telegram とウェブ上でグループの権限、キーワード、挨拶、共有プリセット、セッションの開閉を管理します。アクセスは所有者と管理者の権限に依存します。
 
-[製品ページ](https://krgbot.com/intl/ja/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_ja) · [@KRGBOT](https://t.me/KRGBOT) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
+[製品ページ](https://krgbot.com/intl/ja/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_ja) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
 
 ## 主な機能
 

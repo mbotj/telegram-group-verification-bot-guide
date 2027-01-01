@@ -4,7 +4,7 @@
 
 Telegram 및 웹에서 그룹 권한, 키워드, 인사말, 공유 사전 설정 및 세션 개시 및 종료를 관리합니다. 액세스는 소유자 및 관리자 권한에 따라 달라집니다.
 
-[제품 페이지](https://krgbot.com/intl/ko/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_ko) · [@KRGBOT](https://t.me/KRGBOT) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
+[제품 페이지](https://krgbot.com/intl/ko/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_ko) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
 
 ## 주요 기능
 

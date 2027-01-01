@@ -4,7 +4,7 @@
 
 จัดการสิทธิ์ในการเข้าใช้กลุ่ม, คำค้น, คำอวยพร, ตั้งค่าก่อนใช้งานร่วมกัน และเปิดและปิดวาระงานบน Telegram และเว็บ การเข้าถึงขึ้นอยู่กับสิทธิ์ของเจ้าของและผู้ดูแลระบบ
 
-[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_th) · [@KRGBOT](https://t.me/KRGBOT) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
+[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_th) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
 
 ## ฟีเจอร์
 

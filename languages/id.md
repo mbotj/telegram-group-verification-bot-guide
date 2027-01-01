@@ -4,7 +4,7 @@
 
 Kelola izin grup, kata kunci, pesan sambutan, prasetel bersama, serta pembukaan dan penutupan sesi di Telegram dan dasbor web. Akses tergantung pada pemilik dan izin administrator.
 
-[Halaman produk](https://krgbot.com/intl/id/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_id) · [@KRGBOT](https://t.me/KRGBOT) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
+[Halaman produk](https://krgbot.com/intl/id/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_id) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
 
 ## Fitur
 

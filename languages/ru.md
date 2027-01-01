@@ -4,7 +4,7 @@
 
 Управление разрешениями групп, ключевыми словами, приветствиями, общими настройками и открытием и закрытием сессий на Telegram и в Интернете. Доступ зависит от разрешений владельца и администратора.
 
-[Страница продукта](https://krgbot.com/intl/ru/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_ru) · [@KRGBOT](https://t.me/KRGBOT) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
+[Страница продукта](https://krgbot.com/intl/ru/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_ru) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
 
 ## Возможности
 

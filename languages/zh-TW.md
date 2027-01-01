@@ -4,7 +4,7 @@
 
 在 Telegram 與獨立 Web 工作臺管理群權限、關鍵詞、歡迎訊息、共享預設及上下課，按所有者和授權管理員範圍操作。
 
-[產品網頁](https://krgbot.com/intl/zh-TW/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_zh-TW) · [@KRGBOT](https://t.me/KRGBOT) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
+[產品網頁](https://krgbot.com/intl/zh-TW/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_zh-TW) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
 
 ## 功能介紹
 

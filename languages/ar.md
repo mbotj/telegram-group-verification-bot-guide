@@ -4,7 +4,7 @@
 
 إدارة تصاريح المجموعة، والكلمات الرئيسية، والتحية، والترتيبات المسبقة المشتركة وفتح الجلسة وإغلاقها على Telegram والشبكة. ويتوقف الوصول إلى هذه البرامج على أذون المالك والمدير.
 
-[صفحة المنتج](https://krgbot.com/intl/ar/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_ar) · [@KRGBOT](https://t.me/KRGBOT) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
+[صفحة المنتج](https://krgbot.com/intl/ar/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_ar) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
 
 ## الميزات
 

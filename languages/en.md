@@ -4,7 +4,7 @@
 
 Manage group permissions, keywords, greetings, shared presets and session opening and closing on Telegram and the web. Access depends on the owner and administrator permissions.
 
-[Product page](https://krgbot.com/intl/en/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_en) · [@KRGBOT](https://t.me/KRGBOT) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
+[Product page](https://krgbot.com/intl/en/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_en) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
 
 ## Features
 
